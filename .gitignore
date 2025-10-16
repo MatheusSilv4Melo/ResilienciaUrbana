@@ -1,0 +1,6 @@
+# Arquivos de dados grandes
+dados/BR_setores_CD2022.gpkg
+
+# Cache do Python
+__pycache__/
+*.pyc
